@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/yandex-clone/static/css/main.891806c1.css",
+    "main.js": "/yandex-clone/static/js/main.f4202062.js",
+    "static/js/453.c2c11782.chunk.js": "/yandex-clone/static/js/453.c2c11782.chunk.js",
+    "index.html": "/yandex-clone/index.html",
+    "main.891806c1.css.map": "/yandex-clone/static/css/main.891806c1.css.map",
+    "main.f4202062.js.map": "/yandex-clone/static/js/main.f4202062.js.map",
+    "453.c2c11782.chunk.js.map": "/yandex-clone/static/js/453.c2c11782.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.891806c1.css",
+    "static/js/main.f4202062.js"
+  ]
+}
